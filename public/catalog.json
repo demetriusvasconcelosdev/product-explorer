@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Orbit headphones",
+    "category": "Audio",
+    "cents": 15800,
+    "description": "Over-ear headphones with memory foam cushions and a detachable braided cable."
+  },
+  {
+    "id": 2,
+    "name": "Arc task lamp",
+    "category": "Workspace",
+    "cents": 8400,
+    "description": "A weighted base and swiveling arm direct a warm pool of light onto your desk."
+  },
+  {
+    "id": 3,
+    "name": "Pocket journal",
+    "category": "Stationery",
+    "cents": 1800,
+    "description": "A clothbound journal with 96 dotted pages and a stitched spine."
+  },
+  {
+    "id": 4,
+    "name": "Field speaker",
+    "category": "Audio",
+    "cents": 7200,
+    "description": "A compact wireless speaker with a woven grille and a tactile volume dial."
+  },
+  {
+    "id": 5,
+    "name": "Block clock",
+    "category": "Workspace",
+    "cents": 4600,
+    "description": "A quiet analog desk clock with a solid wood case and a sweep second hand."
+  },
+  {
+    "id": 6,
+    "name": "Studio pencil",
+    "category": "Stationery",
+    "cents": 1200,
+    "description": "A brass mechanical pencil with a knurled grip and a 0.5 mm lead."
+  }
+]
